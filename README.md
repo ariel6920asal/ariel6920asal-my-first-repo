@@ -1,1 +1,0 @@
-# ariel6920asal-my-first-repo
